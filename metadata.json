@@ -1,0 +1,6 @@
+{
+  "name": "LittleSteps - 24h Baby Log & Daily Report",
+  "description": "Mobile-first 24-hour baby tracker for milk intake (with burp check), sleep & wake times, diaper changes (with pooped check), and bath time with end-of-day image/PDF download and weekly trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
